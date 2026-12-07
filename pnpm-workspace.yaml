@@ -30,8 +30,8 @@ overrides:
   "express>body-parser": 2.4.0
   # GHSA-3g3m-2fjr-6pw4: OpenNext and node-minify currently declare glob
   # ranges that stop before the patched major release.
-  "@opennextjs/cloudflare>glob": 14.0.2
-  "@node-minify/core>glob": 14.0.2
+  "@opennextjs/cloudflare>glob": 14.0.6
+  "@node-minify/core>glob": 14.0.6
   # GHSA-g3hv-75wg-m249: upstream ESLint packages still declare affected
   # minimatch majors. Keep the override limited to the direct parents.
   "@typescript-eslint/typescript-estree>minimatch": 11.0.3
@@ -41,3 +41,7 @@ overrides:
   "eslint-plugin-import>minimatch": 11.0.3
   "eslint-plugin-jsx-a11y>minimatch": 11.0.3
   "eslint-plugin-react>minimatch": 11.0.3
+  cross-spawn@7.0.6: 7.1.1
+  minimatch@11.0.8: 11.0.10
+  terser@5.46.0: 5.51.3
+  ws@8.21.0: 8.23.0
